@@ -255,11 +255,11 @@ h1 {
 .stage-media {
   position: relative;
   width: 100%;
-  aspect-ratio: 16 / 10;
+  aspect-ratio: 16 / 9;
   border-radius: 20px;
   overflow: hidden;
   background: #040811;
-  border: 1px solid rgba(148, 197, 255, 0.18);
+  border: 1px solid rgba(148, 197, 255, 0.20);
   margin-bottom: 16px;
   box-shadow: 0 16px 40px rgba(0, 0, 0, 0.55) inset;
 }
