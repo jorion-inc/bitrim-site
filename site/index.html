@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BitRim — Precision Network Routing &amp; Diagnostics for iOS</title>
+  <meta name="description" content="BitRim is a standalone, local-first network routing, rule management, and connection diagnostics utility for iOS published by JORION INC.">
+  <link rel="canonical" href="https://bitrim.app/">
+  <meta name="theme-color" content="#050912">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="BitRim — Precision Network Routing for iOS">
+  <meta property="og:description" content="Local-first network routing, custom protocol profiles, and live diagnostics built for iOS NetworkExtension.">
+  <meta property="og:url" content="https://bitrim.app/">
+  <meta property="og:image" content="https://bitrim.app/assets/icon-512.png">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="stylesheet" href="/assets/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="/">
+        <img class="brand-icon" src="/assets/icon-192.png" alt="BitRim icon" width="34" height="34">
+        <span>BitRim</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="/" aria-current="page">Overview</a>
+        <a href="/support/">Support</a>
+        <a href="/privacy/">Privacy</a>
+        <a href="/terms/">Terms</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            <span>iOS Network Utility &middot; JORION INC</span>
+          </div>
+          <h1>Precision network routing, built for iOS.</h1>
+          <p class="hero-lead">
+            BitRim is a standalone client-side utility for managing your own network profiles, inspecting rule-based routing decisions, and diagnosing connection latency directly on iPhone and iPad.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#capabilities">Explore Capabilities</a>
+            <a class="btn btn-secondary" href="/support/">Documentation &amp; Support</a>
+          </div>
+          <p class="hero-note">
+            Bring-Your-Own Configuration: BitRim does not sell, host, or bundle remote servers or subscriptions. All profiles and endpoints are supplied and controlled exclusively by you.
+          </p>
+        </div>
+
+        <div class="hero-visual">
+          <div class="glass-stage" aria-label="BitRim iOS utility preview">
+            <div class="stage-top">
+              <img class="stage-app-icon" src="/assets/icon-512.png" alt="BitRim App Icon" width="72" height="72">
+              <div>
+                <p class="stage-title">BitRim Engine</p>
+                <p class="stage-sub">On-device PacketTunnel &middot; Local Profile</p>
+              </div>
+            </div>
+            <div class="telemetry-list">
+              <div class="telemetry-row">
+                <span class="telemetry-label">Tunnel Status</span>
+                <span class="telemetry-val pill-ok">Ready</span>
+              </div>
+              <div class="telemetry-row">
+                <span class="telemetry-label">Routing Mode</span>
+                <span class="telemetry-val">Rule-Based Local</span>
+              </div>
+              <div class="telemetry-row">
+                <span class="telemetry-label">DNS Resolver</span>
+                <span class="telemetry-val">DoH / System Local</span>
+              </div>
+              <div class="telemetry-row">
+                <span class="telemetry-label">Profile Storage</span>
+                <span class="telemetry-val">On-Device Only</span>
+              </div>
+              <div class="telemetry-row">
+                <span class="telemetry-label">Telemetry &amp; Ads</span>
+                <span class="telemetry-val">None (Zero SDKs)</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="spec-strip" aria-label="Technical specifications">
+      <div class="container spec-grid">
+        <div class="spec-item">
+          <div class="spec-k">Platform</div>
+          <div class="spec-v">iOS 16.0+ &amp; iPadOS</div>
+        </div>
+        <div class="spec-item">
+          <div class="spec-k">Architecture</div>
+          <div class="spec-v">NEPacketTunnelProvider</div>
+        </div>
+        <div class="spec-item">
+          <div class="spec-k">Privacy Model</div>
+          <div class="spec-v">Data Not Collected</div>
+        </div>
+        <div class="spec-item">
+          <div class="spec-k">Publisher</div>
+          <div class="spec-v">JORION INC (USA)</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="capabilities">
+      <div class="container">
+        <div class="section-header">
+          <h2>Engineered for clarity, control, and low memory overhead</h2>
+          <p>Designed specifically around iOS NetworkExtension constraints with a clean interface for developers, network engineers, and privacy-conscious users operating their own infrastructure.</p>
+        </div>
+
+        <div class="cards-grid">
+          <article class="card">
+            <div class="card-badge" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+            </div>
+            <h3>User-Managed Profiles</h3>
+            <p>Import, validate, and switch between your own structured network configuration files via local files, clipboard, or QR scan. No account registration required.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-badge" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3.6 9h16.8M3.6 15h16.8"/><path d="M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>
+            </div>
+            <h3>Rule-Based Routing</h3>
+            <p>Evaluate domain, IP CIDR, and DNS rules deterministically on-device so corporate, laboratory, and direct local traffic follow predictable paths.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-badge" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 12h4l3-7 4 14 3-7h4"/></svg>
+            </div>
+            <h3>Live Diagnostics</h3>
+            <p>Inspect active session paths, matched rules, DNS query timing, and endpoint RTT directly inside the app to troubleshoot network behavior quickly.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-badge" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M9 9h6v6H9z"/></svg>
+            </div>
+            <h3>Memory-Budgeted Extension</h3>
+            <p>Tuned to operate reliably inside iOS PacketTunnel memory limits, prioritizing stability across Wi-Fi and cellular network transitions.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-badge" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l7 4v5c0 5-3.5 8-7 9-3.5-1-7-4-7-9V7l7-4z"/></svg>
+            </div>
+            <h3>Local-First Privacy</h3>
+            <p>Zero tracking SDKs, zero advertising identifiers, and zero cloud sync by default. Your configuration files and logs stay strictly on your device.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-badge" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M9 15h6"/></svg>
+            </div>
+            <h3>Exportable Local Logs</h3>
+            <p>Capture sanitized, time-bounded local diagnostic logs only when you choose to troubleshoot an issue, and clear them anytime with one tap.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="notice-box">
+          <div>
+            <h3>Independent Utility Software Notice</h3>
+            <p>
+              BitRim is a general-purpose client utility published by JORION INC. It contains no pre-installed remote nodes, does not sell bandwidth or network subscriptions, and connects solely to network endpoints explicitly configured by the user.
+            </p>
+          </div>
+          <a class="btn btn-secondary" href="/privacy/">Read Privacy Policy</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-meta">
+        <strong>BitRim</strong> &middot; Published by <strong>JORION INC</strong><br>
+        2004 Brockwell Ave, Monterey Park, CA 91754, United States<br>
+        &copy; 2026 JORION INC. All rights reserved.
+      </div>
+      <div class="footer-links">
+        <a href="/support/">Support</a>
+        <a href="/privacy/">Privacy Policy</a>
+        <a href="/terms/">Terms of Service</a>
+        <a href="mailto:support@bitrim.app">support@bitrim.app</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Support &amp; FAQ — BitRim</title>
+  <meta name="description" content="Technical support, documentation FAQ, and publisher contact information for BitRim by JORION INC.">
+  <link rel="canonical" href="https://bitrim.app/support/">
+  <meta name="theme-color" content="#050912">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="/assets/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="/">
+        <img class="brand-icon" src="/assets/icon-192.png" alt="BitRim icon" width="34" height="34">
+        <span>BitRim</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="/">Overview</a>
+        <a href="/support/" aria-current="page">Support</a>
+        <a href="/privacy/">Privacy</a>
+        <a href="/terms/">Terms</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <h1>Support &amp; FAQ</h1>
+        <p class="page-meta">Technical assistance for BitRim on iOS and iPadOS &middot; English &amp; 中文 support available</p>
+      </div>
+    </section>
+
+    <section class="container">
+      <div class="doc-card">
+        <div class="support-grid">
+          <div class="support-tile">
+            <h3>Technical Support</h3>
+            <p>Questions about profile formats, iOS NetworkExtension setup, or diagnostics.</p>
+            <a href="mailto:support@bitrim.app">support@bitrim.app</a>
+          </div>
+          <div class="support-tile">
+            <h3>Privacy Inquiries</h3>
+            <p>Privacy policy questions or requests regarding prior support emails.</p>
+            <a href="mailto:privacy@bitrim.app">privacy@bitrim.app</a>
+          </div>
+          <div class="support-tile">
+            <h3>Legal &amp; Compliance</h3>
+            <p>Licensing, terms, or official correspondence for JORION INC.</p>
+            <a href="mailto:legal@bitrim.app">legal@bitrim.app</a>
+          </div>
+        </div>
+
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>Does BitRim include built-in servers or network subscriptions?</summary>
+            <p>
+              No. BitRim is a standalone client utility for iOS. It does not bundle, sell, or provide any remote servers, endpoints, or subscriptions. You import and manage your own network configurations and connect only to infrastructure you control or are authorized to use.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Why does iOS prompt to allow VPN Configurations on first launch?</summary>
+            <p>
+              iOS requires explicit system permission before any app can create a local <code>NEPacketTunnelProvider</code> interface. BitRim uses this Apple system framework solely to apply the routing rules and endpoints defined in your active local profile. You can revoke or remove this configuration anytime in iOS Settings &rarr; General &rarr; VPN &amp; Device Management.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary>How do I troubleshoot a configuration or connectivity issue?</summary>
+            <p>
+              Open the Diagnostics tab inside BitRim to verify profile syntax, test endpoint reachability, and inspect recent local rule matches. If you reach out to <a href="mailto:support@bitrim.app">support@bitrim.app</a>, please include your iOS version, BitRim app version, and a brief description of the behavior (please redact any private server credentials or keys before emailing).
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Where are my configuration files and logs stored?</summary>
+            <p>
+              All imported profiles, routing rules, and local diagnostic logs stay strictly on your device. BitRim has no remote account system and does not upload your configuration data to JORION INC servers.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary>How do I remove all BitRim data from my device?</summary>
+            <p>
+              You can delete individual profiles inside BitRim, or uninstall the app from your iPhone or iPad to remove all local configurations, preferences, and diagnostic logs, along with its iOS VPN configuration profile.
+            </p>
+          </details>
+        </div>
+
+        <h2>Response Time &amp; Publisher Details</h2>
+        <p>
+          We typically respond to emails sent to <a href="mailto:support@bitrim.app">support@bitrim.app</a> within 1–2 business days (Monday–Friday, Pacific Time).
+        </p>
+        <p>
+          <strong>Publisher:</strong> JORION INC<br>
+          <strong>Address:</strong> 2004 Brockwell Ave, Monterey Park, CA 91754, United States<br>
+          <strong>Website:</strong> <a href="https://bitrim.app/">https://bitrim.app</a>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-meta">
+        <strong>BitRim</strong> &middot; Published by <strong>JORION INC</strong><br>
+        2004 Brockwell Ave, Monterey Park, CA 91754, United States<br>
+        &copy; 2026 JORION INC. All rights reserved.
+      </div>
+      <div class="footer-links">
+        <a href="/">Overview</a>
+        <a href="/privacy/">Privacy Policy</a>
+        <a href="/terms/">Terms of Service</a>
+        <a href="mailto:support@bitrim.app">support@bitrim.app</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
