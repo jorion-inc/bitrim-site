@@ -11,7 +11,11 @@
   <meta property="og:title" content="BitRim — Precision Network Routing for iOS">
   <meta property="og:description" content="Local-first network routing, custom protocol profiles, and live diagnostics built for iOS NetworkExtension.">
   <meta property="og:url" content="https://bitrim.app/">
-  <meta property="og:image" content="https://bitrim.app/assets/icon-512.png">
+  <meta property="og:image" content="https://bitrim.app/assets/hero-poster.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="BitRim — Precision Network Routing for iOS">
+  <meta name="twitter:description" content="Local-first network routing, custom protocol profiles, and live diagnostics built for iOS NetworkExtension.">
+  <meta name="twitter:image" content="https://bitrim.app/assets/hero-poster.jpg">
   <link rel="icon" href="/favicon.ico" sizes="any">
   <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
@@ -59,11 +63,24 @@
 
         <div class="hero-visual">
           <div class="glass-stage" aria-label="BitRim iOS utility preview">
-            <div class="stage-top">
-              <img class="stage-app-icon" src="/assets/icon-512.png" alt="BitRim App Icon" width="72" height="72">
-              <div>
-                <p class="stage-title">BitRim Engine</p>
-                <p class="stage-sub">On-device PacketTunnel &middot; Local Profile</p>
+            <div class="stage-media">
+              <video
+                class="stage-video"
+                autoplay
+                muted
+                loop
+                playsinline
+                preload="metadata"
+                poster="/assets/hero-poster.jpg"
+                aria-label="BitRim dark glass orbital globe ambient animation">
+                <source src="/assets/bitrim-hero.mp4" type="video/mp4">
+              </video>
+              <div class="stage-overlay">
+                <img class="stage-app-icon" src="/assets/icon-192.png" alt="BitRim App Icon" width="44" height="44">
+                <div>
+                  <p class="stage-title">BitRim Engine</p>
+                  <p class="stage-sub">On-device PacketTunnel &middot; Local Profile</p>
+                </div>
               </div>
             </div>
             <div class="telemetry-list">
@@ -76,16 +93,12 @@
                 <span class="telemetry-val">Rule-Based Local</span>
               </div>
               <div class="telemetry-row">
-                <span class="telemetry-label">DNS Resolver</span>
-                <span class="telemetry-val">DoH / System Local</span>
-              </div>
-              <div class="telemetry-row">
                 <span class="telemetry-label">Profile Storage</span>
                 <span class="telemetry-val">On-Device Only</span>
               </div>
               <div class="telemetry-row">
                 <span class="telemetry-label">Telemetry &amp; Ads</span>
-                <span class="telemetry-val">None (Zero SDKs)</span>
+                <span class="telemetry-val">Zero SDKs</span>
               </div>
             </div>
           </div>
